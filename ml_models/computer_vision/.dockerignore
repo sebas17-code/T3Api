@@ -1,0 +1,12 @@
+
+.git
+.venv
+__pycache__
+**/__pycache__
+**/*.pyc
+
+webapp_local_backup/
+frontend/
+main.ipynb
+faces.webp
+webapp/db.sqlite3

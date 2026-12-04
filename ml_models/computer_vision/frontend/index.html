@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F2F1EA">
+    <title>Computer Vision | Face Detection</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">CV</div>
+        <div>
+            <h2>Computer Vision</h2>
+            <span>Facial Detection System</span>
+        </div>
+    </div>
+
+    <div class="header-status">
+        <span class="status-dot" id="headerDot"></span>
+        <span id="headerStatus">Cámara desconectada</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <div>
+            <span class="eyebrow">MACHINE LEARNING / COMPUTER VISION</span>
+            <h1>Detección facial</h1>
+            <p>Procesamiento de video en tiempo real.</p>
+        </div>
+        <div class="scan-status" id="scanStatus">INACTIVO</div>
+    </section>
+
+    <section class="dashboard">
+
+        <div class="camera-card">
+
+            <div class="card-header">
+                <div>
+                    <h3>Vista de cámara</h3>
+                    <p>Monitorización en tiempo real</p>
+                </div>
+                <span class="camera-label">LIVE VIEW</span>
+            </div>
+
+            <div class="camera-screen">
+
+                <div class="camera-placeholder" id="placeholder">
+                    <div class="camera-icon">◉</div>
+                    <h3>Cámara desactivada</h3>
+                    <p>Inicia el escaneo para visualizar el video.</p>
+                </div>
+
+                <img id="videoStream" alt="Video procesado">
+
+                <video id="captureVideo" autoplay playsinline muted hidden></video>
+                <canvas id="frameCanvas" hidden></canvas>
+
+                <div class="video-tag" id="videoTag">● LIVE</div>
+            </div>
+
+            <div class="camera-controls">
+                <button class="btn-primary" id="startBtn">
+                    ▶ Iniciar escaneo
+                </button>
+                <button class="btn-secondary" id="stopBtn" disabled>
+                    ■ Detener
+                </button>
+            </div>
+
+        </div>
+
+        <aside class="sidebar">
+
+            <div class="stat-card">
+                <span class="stat-title">ROSTROS DETECTADOS</span>
+                <div class="stat-number" id="faceCount">0</div>
+                <p>Rostros visibles en pantalla</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Estado del sistema</h3>
+
+                <div class="info-row">
+                    <span>Cámara</span>
+                    <strong id="cameraInfo">Desconectada</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Escaneo</span>
+                    <strong id="scanInfo">Detenido</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Detector</span>
+                    <strong>Haar Cascade</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Procesamiento</span>
+                    <strong>OpenCV</strong>
+                </div>
+            </div>
+
+            <div class="info-card description">
+                <h3>Acerca del detector</h3>
+                <p>
+                    Los fotogramas de la cámara se envían al servidor
+                    para localizar rostros mediante clasificadores
+                    Haar Cascade.
+                </p>
+            </div>
+
+        </aside>
+    </section>
+
+    <footer>
+        Computer Vision · Machine Learning Project
+    </footer>
+
+</main>
+
+<script src="./config.js"></script>
+<script src="./app.js"></script>
+
+</body>
+</html>
