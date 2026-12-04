@@ -1,10 +1,12 @@
-
+import os
 import math
 import requests
 from django.shortcuts import render
 
-API_URL = "http://127.0.0.1:8000/predecir"
-
+API_URL = os.getenv(
+    "API_URL",
+    "http://127.0.0.1:8000/predecir"
+)
 
 def inicio(request):
     contexto = {}
