@@ -21,6 +21,18 @@ st.markdown("""
 def load_model():
     return joblib.load("ml_models/random_forest/models/modelo_random_forest_ampliado.pkl")
 
+
+import sys
+from importlib.metadata import version
+
+print("===== VERSIONES STREAMLIT =====")
+print("Python:", sys.version)
+
+for package in ["scikit-learn", "numpy", "scipy", "joblib", "pandas"]:
+    print(f"{package}: {version(package)}")
+
+print("===============================")
+
 model = load_model()
 features = model.feature_names_in_  # Lista de 34 columnas
 

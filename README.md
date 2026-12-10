@@ -5,7 +5,7 @@ Repositorio académico que reúne ejercicios de preparación de datos y dos apli
 <p align="left">
   <a href="https://t3api-frontend.vercel.app/"><img alt="Computer Vision frontend" src="https://img.shields.io/badge/Computer%20Vision-Vercel-black?logo=vercel"></a>
   <a href="https://tapi3-production.up.railway.app/docs"><img alt="Regression API" src="https://img.shields.io/badge/Regression%20API-Railway-7B2FF7?logo=railway"></a>
-  <a href="https://t3appi.streamlit.app/"><img alt="Regression API" src=""></a>
+  <a href="https://t3appi.streamlit.app/"><img alt="Streamlit" src=""></a>
 </p>
 
 > **Repositorio:** [sebas17-code/T3Api](https://github.com/sebas17-code/T3Api)  
